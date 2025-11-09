@@ -1,0 +1,15 @@
+.container {
+  padding: 20px;
+  font-family: Arial;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+th, td {
+  text-align: left;
+}
+th {
+  background: #f2f2f2;
+}

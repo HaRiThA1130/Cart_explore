@@ -1,0 +1,17 @@
+<div *ngIf="cart" class="container">
+  <h2>Cart Details - ID: {{ cart.id }}</h2>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Title</th>
+      <th>Price</th>
+      <th>Discount %</th>
+      <th>After Discount</th>
+    </tr>
+    <tr *ngFor="let item of cart.products">
+      <td>{{ item.title }}</td>
+      <td>{{ item.price | currency:'INR' }}</td>
+      <td>{{ item.discountPercentage / 100 | percent:'1.0-0' }}</td>
+      <td>{{ item.price | discount:item.discountPercentage | currency:'INR' }}</td>
+    </tr>
+  </table>
+</div>
